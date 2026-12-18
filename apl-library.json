@@ -1,0 +1,20 @@
+{
+  "name": "parsec_html",
+  "package": "parsec-html",
+  "version": "1.0.0",
+  "title": "مكتبة parsec_html للغة APL",
+  "description": "مكتبة parsec_html للغة APL. كلمات عربية للغة APL تلف حزمة parsec_html.",
+  "entry": "parsec_html_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "parsec-html"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parsec_html"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parsec_html"
+}
